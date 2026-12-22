@@ -33,13 +33,37 @@
     .card p { margin:0; font-size:13.5px; line-height:1.6; color:var(--soft); }
     .note { background:#fff; border:1px solid var(--line); border-radius:16px; padding:18px; font-size:13.5px; line-height:1.65; color:var(--soft); }
     .links a { color:var(--aqua-ink); font-weight:700; text-decoration:none; margin-right:18px; font-size:13.5px; }
+    .links a.danger { color:#D32F2F; text-decoration:underline; }
     footer { padding:26px 0 44px; font-size:12.5px; color:var(--muted); }
     footer a { color:var(--aqua-ink); }
     @media (max-width:760px) {
-      .hero { grid-template-columns:1fr; }
-      h1 { font-size:32px; }
+      .wrap { padding:0 16px; }
+      header { padding:14px 0; }
+      .hero { grid-template-columns:1fr; gap:18px; padding:12px 0 4px; }
+      h1 { font-size:29px; line-height:1.12; margin-bottom:12px; }
+      .lede { font-size:15px; line-height:1.6; margin-bottom:16px; }
+      .cta { display:flex; width:100%; justify-content:center; padding:14px 18px; }
+      .soon { text-align:center; }
+      section { padding:24px 0; }
+      h2 { font-size:18px; }
       .grid { grid-template-columns:1fr; }
-      .shots img { max-width:130px; }
+      .card { padding:16px; }
+      /* Screenshots: swipeable row, one card at a time */
+      .shots {
+        justify-content:flex-start;
+        gap:10px;
+        overflow-x:auto;
+        overflow-y:hidden;
+        -webkit-overflow-scrolling:touch;
+        scroll-snap-type:x mandatory;
+        touch-action:auto;
+        margin:0 -16px;
+        padding:2px 16px 12px;
+        scrollbar-width:none;
+        overscroll-behavior-x:contain;
+      }
+      .shots::-webkit-scrollbar { display:none; }
+      .shots img { flex:0 0 auto; width:66vw; max-width:240px; scroll-snap-align:start; scroll-snap-stop:always; }
     }
   </style>
 </head>
@@ -102,7 +126,7 @@
       <h2>Policies and contact</h2>
       <a href="https://whoss4hill.github.io/play-and-earn-legal/privacy.html">Privacy policy</a>
       <a href="https://whoss4hill.github.io/play-and-earn-legal/terms.html">Terms of use</a>
-      <a href="https://whoss4hill.github.io/play-and-earn-legal/data-deletion.html">Delete your data</a>
+      <a class="danger" href="https://whoss4hill.github.io/play-and-earn-legal/data-deletion.html">Delete your data</a>
       <a href="mailto:whos.s4hill@gmail.com">whos.s4hill@gmail.com</a>
     </section>
 
