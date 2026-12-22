@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Play &amp; Earn — earn coins, withdraw to UPI</title>
+  <meta name="description" content="Play & Earn is an Android app where you earn coins by completing simple tasks and offers, then withdraw them to UPI or a gift card." />
+  <style>
+    :root { --aqua:#46C3D0; --aqua-ink:#0E7C8A; --ink:#1D2233; --soft:#4a5266; --muted:#7A8397; --line:rgba(29,34,51,.09); --bg:#F4F5F9; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink);
+      font-family:"DM Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; -webkit-font-smoothing:antialiased; }
+    .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
+    header { padding:18px 0; }
+    .brand { display:flex; align-items:center; gap:10px; }
+    .mark { width:38px; height:38px; border-radius:11px; background:linear-gradient(135deg,#5ED2DC,#46C3D0);
+      color:#073b42; font-size:8.5px; font-weight:800; display:grid; place-items:center; text-align:center; line-height:1.05; }
+    .brand strong { font-size:16px; }
+    .hero { display:grid; gap:26px; grid-template-columns:1.1fr .9fr; align-items:center; padding:26px 0 10px; }
+    h1 { font-size:42px; line-height:1.08; letter-spacing:-.03em; margin:0 0 14px; }
+    .lede { font-size:16px; line-height:1.65; color:var(--soft); margin:0 0 20px; max-width:46ch; }
+    .cta { display:inline-flex; align-items:center; gap:8px; padding:13px 20px; border-radius:999px;
+      background:linear-gradient(135deg,#5ED2DC,#46C3D0); color:#073b42; font-weight:800; font-size:14px; text-decoration:none; }
+    .soon { margin-top:12px; font-size:13px; color:var(--muted); }
+    .shots { display:flex; gap:12px; justify-content:center; }
+    .shots img { width:100%; max-width:170px; border-radius:16px; border:1px solid var(--line); background:#fff;
+      box-shadow:0 14px 30px rgba(27,34,51,.10); }
+    section { padding:34px 0; }
+    h2 { font-size:20px; margin:0 0 14px; letter-spacing:-.01em; }
+    .grid { display:grid; gap:14px; grid-template-columns:repeat(3,1fr); }
+    .card { background:#fff; border:1px solid var(--line); border-radius:16px; padding:18px; }
+    .card h3 { margin:0 0 6px; font-size:15px; }
+    .card p { margin:0; font-size:13.5px; line-height:1.6; color:var(--soft); }
+    .note { background:#fff; border:1px solid var(--line); border-radius:16px; padding:18px; font-size:13.5px; line-height:1.65; color:var(--soft); }
+    .links a { color:var(--aqua-ink); font-weight:700; text-decoration:none; margin-right:18px; font-size:13.5px; }
+    footer { padding:26px 0 44px; font-size:12.5px; color:var(--muted); }
+    footer a { color:var(--aqua-ink); }
+    @media (max-width:760px) {
+      .hero { grid-template-columns:1fr; }
+      h1 { font-size:32px; }
+      .grid { grid-template-columns:1fr; }
+      .shots img { max-width:130px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="mark">Play<br />&amp; Earn</div>
+        <strong>Play &amp; Earn</strong>
+      </div>
+    </header>
+
+    <div class="hero">
+      <div>
+        <h1>Earn coins from simple tasks. Withdraw to UPI.</h1>
+        <p class="lede">
+          Play &amp; Earn is an Android app where you collect coins by completing offers and everyday tasks,
+          then take them out as a UPI transfer or a gift card. The coin rate is shown before you confirm
+          anything, and every withdrawal goes out in one weekly UPI batch.
+        </p>
+        <a class="cta" href="#how">How it works</a>
+        <div class="soon">Coming soon on Google Play.</div>
+      </div>
+      <div class="shots">
+        <img src="screens/home.png" alt="Play &amp; Earn home screen with coin balance and tasks" />
+        <img src="screens/wallet.png" alt="Wallet screen with coin balance and withdraw option" />
+        <img src="screens/tasks.png" alt="Tasks screen listing offers" />
+      </div>
+    </div>
+
+    <section id="how">
+      <h2>How it works</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>1. Pick a task</h3>
+          <p>Install an app, try a game or finish an offer from the Tasks tab. Each one shows the coins it pays before you start.</p>
+        </div>
+        <div class="card">
+          <h3>2. Collect coins</h3>
+          <p>Coins land once the partner confirms the action. The rate is 120 coins = Rs 1, and the minimum withdrawal is Rs 10.</p>
+        </div>
+        <div class="card">
+          <h3>3. Withdraw</h3>
+          <p>Request a UPI payout or a gift card from the Wallet. Requests go out in one weekly batch, and the status is shown in the app.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Good to know</h2>
+      <p class="note">
+        Play &amp; Earn is for users 18 and older. Coins are a loyalty unit, not money: they have no cash value
+        until a withdrawal is approved. Rewards depend on the partner confirming the action, so installing an app
+        and closing it early does not pay. The app is not published on Google Play yet — this page is the
+        public home for it while it is in review.
+      </p>
+    </section>
+
+    <section class="links">
+      <h2>Policies and contact</h2>
+      <a href="https://whoss4hill.github.io/play-and-earn-legal/privacy.html">Privacy policy</a>
+      <a href="https://whoss4hill.github.io/play-and-earn-legal/terms.html">Terms of use</a>
+      <a href="https://whoss4hill.github.io/play-and-earn-legal/data-deletion.html">Delete your data</a>
+      <a href="mailto:whos.s4hill@gmail.com">whos.s4hill@gmail.com</a>
+    </section>
+
+    <footer>
+      Play &amp; Earn · <a href="mailto:whos.s4hill@gmail.com">whos.s4hill@gmail.com</a>
+    </footer>
+  </div>
+</body>
+</html>
